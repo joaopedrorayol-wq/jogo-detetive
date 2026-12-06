@@ -1,0 +1,139 @@
+{
+  "id": "expresso-noturno",
+  "titulo": "Neblina no Expresso Serra Azul",
+  "resumo": "Um desembargador aparece morto numa cabine trancada de um trem noturno.",
+  "introducao": "Serra Azul, 1952. O trem noturno corta a neblina entre duas cidades adormecidas. Às 7h da manhã, a sobrinha do Desembargador Afonso Teixeira bateu na cabine 7 e ninguém respondeu. A porta estava trancada, e o condutor a abriu com a chave-mestra. Lá dentro, o juiz estava morto, com um abridor de cartas cravado no peito. O trem só para na próxima estação daqui a três horas. O culpado ainda está a bordo.",
+  "vitima": {
+    "nome": "Desembargador Afonso Teixeira",
+    "descricao": "Juiz temido e poderoso. Muitos o chamavam de justo, mas outros diziam que ele vendia sentenças."
+  },
+  "suspeitos": [
+    {
+      "id": "mario",
+      "nome": "Mário Fontes",
+      "descricao": "O condutor do trem. Discreto e pontual. Carrega um molho de chaves na cintura.",
+      "segredo": "O irmão dele, Tito, foi condenado pelo juiz e morreu na prisão. Mário entrou na cabine com a chave-mestra entre 1h e 2h, sufocou o juiz com o travesseiro e cravou o abridor de cartas depois, para despistar.",
+      "depoimentos": [
+        "Fiz a ronda às duas da manhã. Tudo silencioso, todas as portas trancadas.",
+        "O Desembargador? Homem importante. Eu nem sabia quem era até ver o nome na lista de passageiros."
+      ]
+    },
+    {
+      "id": "clara",
+      "nome": "Clara Vasques",
+      "descricao": "Jornalista jovem e insistente, viajando sozinha com uma máquina de escrever.",
+      "segredo": "Investigava a corrupção do juiz e marcou uma entrevista com ele para a manhã seguinte. Precisava dele vivo.",
+      "depoimentos": [
+        "Sim, eu estava investigando o juiz. Ele ia me dar uma entrevista hoje de manhã. Morto, ele não me serve para nada.",
+        "Ouvi passos no corredor por volta de uma e meia, e um tilintar de chaves. Muitas chaves."
+      ]
+    },
+    {
+      "id": "henrique",
+      "nome": "Dr. Henrique Sales",
+      "descricao": "Médico de meia-idade, sempre com a maleta preta.",
+      "segredo": "Passou a madrugada cuidando de uma menina com febre no vagão 3. Não tem nada a ver com o crime.",
+      "depoimentos": [
+        "Passei a madrugada cuidando de uma menina com febre no vagão 3.",
+        "Examinei o corpo de manhã. Pela rigidez, ele morreu entre uma e duas da manhã, posso garantir."
+      ]
+    },
+    {
+      "id": "leonor",
+      "nome": "Leonor Teixeira",
+      "descricao": "Sobrinha do juiz. Bem-vestida e impaciente.",
+      "segredo": "Achava que ia herdar a fortuna, mas o tio já tinha deixado tudo para uma fundação. Jogou cartas no restaurante até as 3h.",
+      "depoimentos": [
+        "Joguei cartas a noite toda no vagão-restaurante. Meu tio e eu mal nos falávamos.",
+        "Herança? Ele deixou tudo para uma fundação. Fez questão de me contar no jantar, o velho cruel."
+      ]
+    },
+    {
+      "id": "gaspar",
+      "nome": "Gaspar Rocha",
+      "descricao": "Empresário rico. O juiz ia julgar o processo dele na semana seguinte.",
+      "segredo": "Anda armado e torcia pela morte do juiz, mas jogou cartas com Leonor até as 3h.",
+      "depoimentos": [
+        "Meu processo? Os advogados resolvem. Não preciso sujar as mãos.",
+        "Sim, ando armado. Um homem de negócios tem inimigos. Mas a arma não saiu da cintura, e ninguém ouviu tiro nenhum."
+      ]
+    }
+  ],
+  "locais": [
+    {
+      "id": "cabine7",
+      "nome": "Cabine 7 (da vítima)",
+      "descricao": "Uma cabine de luxo, com cortinas de veludo e cheiro de colônia.",
+      "pistas": [
+        "O abridor de cartas está cravado no peito, mas quase não há sangue no lençol.",
+        "Há penas de travesseiro sob as unhas do juiz. O travesseiro está sem fronha, jogado no maleiro."
+      ]
+    },
+    {
+      "id": "restaurante",
+      "nome": "Vagão-restaurante",
+      "descricao": "Mesas com toalhas brancas e cinzeiros cheios.",
+      "pistas": [
+        "A folha de apostas mostra que Leonor e Gaspar jogaram cartas das 23h às 3h com mais dois passageiros.",
+        "O garçom diz que o juiz jantou sozinho e voltou para a cabine às 22h30, bem-disposto."
+      ]
+    },
+    {
+      "id": "bagagens",
+      "nome": "Vagão de bagagens",
+      "descricao": "Malas, sacos de correspondência e o banquinho onde o condutor descansa.",
+      "pistas": [
+        "Escondida sob os sacos de correspondência há uma fronha branca, amassada e úmida.",
+        "Uma fotografia antiga de dois rapazes, com a dedicatória: 'Para o Mário, do seu irmão Tito — 1939'."
+      ]
+    },
+    {
+      "id": "cabineclara",
+      "nome": "Cabine de Clara",
+      "descricao": "Papéis espalhados e uma máquina de escrever portátil.",
+      "pistas": [
+        "No bloco de Clara: 'Provas de que T. vende sentenças. Preciso dele vivo para confessar diante do jornal.'",
+        "Uma cópia de bilhete de Clara para o juiz: 'Amanhã o país inteiro saberá quem o senhor é.'"
+      ]
+    },
+    {
+      "id": "cabinemedico",
+      "nome": "Cabine do Dr. Sales",
+      "descricao": "Arrumada demais. A maleta preta está sobre a cama.",
+      "pistas": [
+        "Na maleta, um frasco de sedativo com o lacre da farmácia intacto.",
+        "No caderno do médico: 'Vagão 3, menina, 39 graus. Atendida das 1h às 2h30.'"
+      ]
+    }
+  ],
+  "pistasSecretas": [
+    "A porta da cabine 7 tranca sozinha ao fechar. Para abrir por fora, só com a chave do passageiro ou com a chave-mestra do condutor.",
+    "Tito Fontes morreu na prisão em 1946. Foi condenado pelo Desembargador Teixeira.",
+    "A chave da cabine 7 estava no bolso do paletó do juiz, pendurado dentro da cabine.",
+    "Os outros dois jogadores de cartas confirmam que Leonor e Gaspar não saíram da mesa antes das 3h.",
+    "A mãe da menina do vagão 3 confirma que o Dr. Sales ficou com elas das 1h às 2h30.",
+    "Nenhum passageiro ouviu tiro ou grito durante a noite.",
+    "Quando alguém é esfaqueado depois de morto, quase não sangra.",
+    "Na última parada, Clara telegrafou para o jornal: 'Entrevista confirmada amanhã. Ele vai falar.'"
+  ],
+  "armas": [
+    { "id": "abridor", "nome": "Abridor de cartas" },
+    { "id": "travesseiro", "nome": "Travesseiro (asfixia)" },
+    { "id": "sedativo", "nome": "Sedativo" },
+    { "id": "revolver", "nome": "Revólver" },
+    { "id": "cordao", "nome": "Cordão da cortina" }
+  ],
+  "motivos": [
+    { "id": "heranca", "nome": "Herança" },
+    { "id": "vinganca", "nome": "Vingança por um irmão" },
+    { "id": "reportagem", "nome": "Impedir uma reportagem" },
+    { "id": "processo", "nome": "Escapar de uma condenação" },
+    { "id": "divida", "nome": "Dívida de jogo" }
+  ],
+  "solucao": {
+    "culpado": "mario",
+    "arma": "travesseiro",
+    "motivo": "vinganca",
+    "explicacao": "Foi Mário Fontes, o condutor. O juiz condenou o irmão dele, Tito, que morreu na prisão. Entre 1h e 2h, Mário abriu a cabine 7 com a chave-mestra, já que a chave do juiz estava lá dentro. Clara ouviu o tilintar de chaves. Ele sufocou o juiz com o travesseiro, e por isso havia penas sob as unhas. Depois cravou o abridor de cartas para fingir uma facada, mas morto não sangra. A fronha ficou escondida no vagão de bagagens, o canto dele. Leonor e Gaspar jogavam cartas, o médico estava no vagão 3 com o sedativo lacrado, e Clara precisava do juiz vivo."
+  }
+}

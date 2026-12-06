@@ -1,0 +1,139 @@
+{
+  "id": "clube-lua-negra",
+  "titulo": "O Último Drinque no Clube Lua Negra",
+  "resumo": "O dono de uma boate é encontrado morto no escritório, depois do show da meia-noite.",
+  "introducao": "Porto Cinza, 1948. A chuva não para há três dias. No Clube Lua Negra, o jazz tocou até tarde, mas às 0h50 o pianista subiu ao escritório e encontrou Vicente Moura, o dono da casa, caído sobre a mesa, com um copo de uísque pela metade ao lado. A polícia trancou as portas. Ninguém sai até que vocês, detetives, descubram quem matou Vicente, com o quê e por quê.",
+  "vitima": {
+    "nome": "Vicente Moura",
+    "descricao": "Dono do Clube Lua Negra. Charmoso, endividado e cheio de inimigos."
+  },
+  "suspeitos": [
+    {
+      "id": "lola",
+      "nome": "Lola Duarte",
+      "descricao": "A cantora estrela do clube. Era amante de Vicente.",
+      "segredo": "Vicente terminou com ela naquela noite. Ela está magoada, mas é inocente: ficou no palco das 23h às 0h30.",
+      "depoimentos": [
+        "Eu estava no palco a noite inteira, meu bem. Pergunte a qualquer um que tenha ouvido 'Noite Sem Fim'.",
+        "Sim, nós brigamos. Vicente queria terminar. Mas eu não mato homem nenhum por amor. Amor não vale tanto."
+      ]
+    },
+    {
+      "id": "otavio",
+      "nome": "Otávio Lins",
+      "descricao": "O contador do clube. Magro, suado, fotógrafo nas horas vagas.",
+      "segredo": "Desviava dinheiro do clube. Vicente descobriu e ia denunciá-lo. Otávio levou o uísque envenenado com cianeto ao escritório à meia-noite.",
+      "depoimentos": [
+        "Passei a noite fechando as contas na salinha dos fundos. Não vi nada, não ouvi nada.",
+        "O senhor Moura e eu? Relação estritamente profissional. Os números estavam em perfeita ordem. Perfeita!"
+      ]
+    },
+    {
+      "id": "bruno",
+      "nome": "Bruno 'Tijolo' Santana",
+      "descricao": "O segurança da porta. Grande, calado, anda armado.",
+      "segredo": "Deve dinheiro a um agiota, mas não tem nada a ver com a morte. Ficou na porta a noite toda.",
+      "depoimentos": [
+        "Fiquei na porta das dez às duas. Lá pela meia-noite vi o contador subindo a escada com um copo na mão. Achei normal, ele vive lá em cima.",
+        "Meu revólver? Fica atrás do balcão. Nunca precisei usar aqui dentro."
+      ]
+    },
+    {
+      "id": "celeste",
+      "nome": "Celeste Moura",
+      "descricao": "A esposa de Vicente. Elegante, fria, sempre de luvas.",
+      "segredo": "Sabia das amantes do marido e queria o divórcio. Chegou ao clube às 1h10, depois da morte.",
+      "depoimentos": [
+        "Cheguei à uma e pouco para buscar meu marido. Encontrei a polícia na porta.",
+        "A herança? Meu marido estava falido, detetive. Só deixou dívidas."
+      ]
+    },
+    {
+      "id": "raul",
+      "nome": "Raul Pestana",
+      "descricao": "O pianista. Vicente devia três meses de salário a ele.",
+      "segredo": "Ia ser demitido, mas tocou ao lado de Lola até 0h30 e só subiu ao escritório às 0h50, quando achou o corpo.",
+      "depoimentos": [
+        "Fui eu que encontrei o corpo, perto da uma. Subi para cobrar meu salário atrasado.",
+        "Ele ia me mandar embora, é verdade. Mas que vantagem eu teria matando quem me deve dinheiro?"
+      ]
+    }
+  ],
+  "locais": [
+    {
+      "id": "escritorio",
+      "nome": "Escritório de Vicente",
+      "descricao": "Uma sala abafada no andar de cima, com cheiro de charuto.",
+      "pistas": [
+        "O copo de uísque ao lado do corpo tem um leve cheiro de amêndoas amargas.",
+        "O livro-caixa do mês está aberto, com várias linhas circuladas em vermelho e a anotação: 'O.L. — falar amanhã com o delegado'."
+      ]
+    },
+    {
+      "id": "palco",
+      "nome": "Palco e camarim",
+      "descricao": "Luzes apagadas, cadeiras viradas, um piano de cauda.",
+      "pistas": [
+        "O programa da noite mostra que Lola cantou sem intervalo das 23h à 0h30, acompanhada só pelo piano de Raul.",
+        "No camarim de Lola, um bilhete amassado de Vicente: 'Não me procure mais. Acabou.'"
+      ]
+    },
+    {
+      "id": "bar",
+      "nome": "Bar do salão",
+      "descricao": "Garrafas pela metade e um espelho rachado.",
+      "pistas": [
+        "No caderno do barman: 'Meia-noite — dose de uísque para o patrão. Alguém do andar de cima veio buscar.'",
+        "Atrás do balcão está o revólver .38 de Bruno, coberto de pó, com todas as balas no tambor."
+      ]
+    },
+    {
+      "id": "fundos",
+      "nome": "Salinha dos fundos",
+      "descricao": "A sala do contador: papéis, uma lâmpada fraca e um armário trancado.",
+      "pistas": [
+        "No armário de Otávio há frascos de químicos para revelar fotografias. O de cianeto de potássio está quase vazio.",
+        "Na gaveta, uma passagem de navio para Buenos Aires, só de ida, em nome de Otávio Lins, comprada ontem."
+      ]
+    },
+    {
+      "id": "beco",
+      "nome": "Beco dos fundos",
+      "descricao": "Lixo, poças e a porta de serviço.",
+      "pistas": [
+        "No lixo está a corda velha do piano, trocada na véspera. Está inteira e enferrujada, sem sinal de uso recente.",
+        "Uma navalha de barbeiro esquecida num caixote, limpa e cega. Pertence ao barbeiro da esquina, que fechou às 18h."
+      ]
+    }
+  ],
+  "pistasSecretas": [
+    "O legista estimou a morte entre 0h e 0h30. Não há nenhum ferimento: foi envenenamento.",
+    "Um cliente fiel jura que Lola não saiu do palco nem para beber água entre 23h e 0h30.",
+    "Na véspera, Vicente comentou com o barman: 'Tem rato roendo o meu cofre, e eu sei quem é.'",
+    "O porteiro anotou a chegada do carro de Celeste Moura às 1h10.",
+    "Otávio pediu adiantamento de salário três vezes no último mês, mesmo com o clube em crise.",
+    "Raul tocou a noite toda ao lado de Lola. O piano não parou entre 23h e 0h30.",
+    "Cheiro de amêndoas amargas é o sinal clássico do cianeto, que também é usado para revelar fotografias.",
+    "Uma câmera fotográfica e vários rolos de filme foram achados no armário de Otávio."
+  ],
+  "armas": [
+    { "id": "veneno", "nome": "Cianeto no uísque" },
+    { "id": "revolver", "nome": "Revólver .38" },
+    { "id": "corda", "nome": "Corda de piano" },
+    { "id": "navalha", "nome": "Navalha" },
+    { "id": "castical", "nome": "Castiçal de bronze" }
+  ],
+  "motivos": [
+    { "id": "ciume", "nome": "Ciúme e amor rejeitado" },
+    { "id": "heranca", "nome": "Herança" },
+    { "id": "desfalque", "nome": "Esconder um desfalque" },
+    { "id": "demissao", "nome": "Vingança por demissão" },
+    { "id": "agiota", "nome": "Dívida com agiota" }
+  ],
+  "solucao": {
+    "culpado": "otavio",
+    "arma": "veneno",
+    "motivo": "desfalque",
+    "explicacao": "Foi Otávio Lins. O contador desviava dinheiro do clube, e Vicente descobriu: o livro-caixa marcado com 'O.L.' e o recado para o delegado provam isso. À meia-noite, Otávio buscou a dose de uísque no bar, pôs nela o cianeto que usava para revelar fotografias e levou o copo ao escritório. Bruno o viu subir. A morte por veneno, entre 0h e 0h30, descarta o revólver, a corda e a navalha. Lola e Raul estavam no palco, e Celeste só chegou à 1h10. A passagem só de ida para Buenos Aires era o plano de fuga."
+  }
+}

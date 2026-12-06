@@ -1,0 +1,139 @@
+{
+  "id": "galeria-aurora",
+  "titulo": "Sombras na Galeria Aurora",
+  "resumo": "Um crítico de arte cai da escada em espiral no meio de um vernissage. Foi mesmo um acidente?",
+  "introducao": "Porto Cinza, 1950. Noite de vernissage na Galeria Aurora: champanhe, fumaça e quadros caríssimos. Às 21h45, um grito cortou o salão. Teodoro Valença, o crítico de arte mais temido da cidade, estava caído ao pé da escada em espiral que leva ao mezanino. A galerista fala em acidente, mas o inspetor desconfia. Ninguém deixa o prédio até que vocês esclareçam o caso.",
+  "vitima": {
+    "nome": "Teodoro Valença",
+    "descricao": "Crítico de arte venenoso. Uma frase dele fazia ou destruía uma carreira."
+  },
+  "suspeitos": [
+    {
+      "id": "beatriz",
+      "nome": "Beatriz Arantes",
+      "descricao": "Dona da galeria. Sorriso perfeito, olhar de quem calcula tudo.",
+      "segredo": "Vendia quadros falsificados. Teodoro descobriu e ia publicar. Às 21h15 ela o chamou ao escritório, discutiram, e ela o golpeou na nuca com a estatueta de mármore. Depois empurrou o corpo escada abaixo para parecer acidente e lavou a estatueta.",
+      "depoimentos": [
+        "Fiquei no salão o tempo todo, recebendo os convidados. Teodoro era um velho amigo da galeria.",
+        "Bem... subi ao escritório uma vez, rapidinho, para buscar o champanhe especial. Lá pelas nove e quinze, acho."
+      ]
+    },
+    {
+      "id": "caio",
+      "nome": "Caio Mendes",
+      "descricao": "Pintor jovem e esquentado. Teodoro arrasou sua última exposição.",
+      "segredo": "Odiava o crítico, mas ficou fumando sozinho na varanda das 21h às 21h40.",
+      "depoimentos": [
+        "Odeio aquele homem, não vou mentir. Mas fiquei fumando na varanda, remoendo minha raiva. Não matei ninguém.",
+        "Da varanda dá para ver a janela do mezanino. Lá pelas nove e vinte, vi a luz do escritório acesa e duas sombras discutindo."
+      ]
+    },
+    {
+      "id": "sofia",
+      "nome": "Sofia Lemos",
+      "descricao": "Restauradora da galeria. Mãos manchadas de tinta, voz baixa.",
+      "segredo": "É ela quem pinta as falsificações, obrigada por Beatriz. Tem medo, mas estava dando uma palestra na hora do crime.",
+      "depoimentos": [
+        "Eu estava dando a palestra sobre restauração. Trinta pessoas me viram.",
+        "Os quadros? São... autênticos. Claro que são. (Ela evita o seu olhar.)"
+      ]
+    },
+    {
+      "id": "augusto",
+      "nome": "Augusto Prado",
+      "descricao": "Colecionador rico. Emprestou muito dinheiro a Teodoro.",
+      "segredo": "Queria receber a dívida, e não matar o devedor. Passou o tempo do crime ao telefone, na recepção.",
+      "depoimentos": [
+        "Teodoro me devia dinheiro, sim. Mas defunto não paga dívida, detetive.",
+        "Quando chegou, ele me disse: 'Hoje vou estragar a festa da Beatriz.' Achei que era brincadeira."
+      ]
+    },
+    {
+      "id": "marta",
+      "nome": "Marta Valença",
+      "descricao": "Ex-esposa do crítico. Chegou tarde e não parece triste.",
+      "segredo": "Chegou às 21h30, depois do crime. O seguro de vida de Teodoro foi cancelado há anos.",
+      "depoimentos": [
+        "Cheguei às nove e meia, quando já estava tudo acabado. Pergunte ao manobrista.",
+        "O seguro de vida? Ele cancelou faz dois anos, para pagar dívidas. Eu não ganho um tostão com isso."
+      ]
+    }
+  ],
+  "locais": [
+    {
+      "id": "escada",
+      "nome": "Pé da escada em espiral",
+      "descricao": "Degraus de ferro, um corrimão frio e o corpo coberto por um lençol.",
+      "pistas": [
+        "Há um ferimento redondo na nuca do crítico, e os degraus de ferro só têm quinas retas.",
+        "Na mão do morto, um pedaço de etiqueta de leilão com a palavra 'FALSO' escrita a lápis."
+      ]
+    },
+    {
+      "id": "escritorio",
+      "nome": "Escritório do mezanino",
+      "descricao": "A sala particular da galerista, no alto da escada.",
+      "pistas": [
+        "A estatueta de mármore 'A Musa' foi lavada há pouco tempo: ainda há água na base.",
+        "Na lixeira, um rascunho de artigo de Teodoro: 'A Galeria Aurora vende mentiras emolduradas.'"
+      ]
+    },
+    {
+      "id": "atelie",
+      "nome": "Ateliê de restauração",
+      "descricao": "Telas, pincéis e um cheiro forte de verniz.",
+      "pistas": [
+        "Pigmentos modernos e telas envelhecidas de propósito com chá e fumaça.",
+        "Na agenda de Sofia: 'B. exige mais três quadros até sexta. Não aguento mais.'"
+      ]
+    },
+    {
+      "id": "salao",
+      "nome": "Salão principal",
+      "descricao": "Quadros nas paredes, taças pela metade, convidados cochichando.",
+      "pistas": [
+        "O programa mostra que Sofia deu uma palestra das 21h às 21h40, diante de trinta convidados.",
+        "A taça de champanhe de Teodoro está cheia e sem nenhum resíduo estranho."
+      ]
+    },
+    {
+      "id": "varanda",
+      "nome": "Varanda",
+      "descricao": "Vista para a cidade molhada e o cheiro de cigarro barato.",
+      "pistas": [
+        "Muitas pontas do mesmo cigarro barato que Caio fuma: ele passou um bom tempo ali.",
+        "Um bilhete de Augusto no chão: 'Teodoro, quero meu dinheiro até o fim do mês.'"
+      ]
+    }
+  ],
+  "pistasSecretas": [
+    "O legista diz que a morte veio de um golpe na nuca com um objeto pesado e arredondado, antes da queda.",
+    "O manobrista confirma que Marta chegou às 21h30.",
+    "Os convidados confirmam que Sofia falou na palestra das 21h às 21h40, sem sair do salão.",
+    "Às 20h, Teodoro telefonou para o jornal: 'Amanhã sai a matéria das falsificações. Guardem a capa.'",
+    "Só a galerista tem a chave do escritório do mezanino.",
+    "O garçom serviu Caio na varanda às 21h15 e às 21h30. Ele não saiu de lá.",
+    "A estatueta 'A Musa' tem a base redonda e pesa quase três quilos.",
+    "A telefonista confirma que Augusto falou ao telefone da recepção das 21h10 às 21h35."
+  ],
+  "armas": [
+    { "id": "estatueta", "nome": "Estatueta de mármore" },
+    { "id": "empurrao", "nome": "Empurrão na escada" },
+    { "id": "veneno", "nome": "Veneno no champanhe" },
+    { "id": "tesoura", "nome": "Tesoura de moldura" },
+    { "id": "fio", "nome": "Fio de luminária" }
+  ],
+  "motivos": [
+    { "id": "critica", "nome": "Vingança por uma crítica" },
+    { "id": "divida", "nome": "Cobrar uma dívida" },
+    { "id": "seguro", "nome": "Seguro de vida" },
+    { "id": "falsificacao", "nome": "Esconder as falsificações" },
+    { "id": "ciume", "nome": "Ciúme" }
+  ],
+  "solucao": {
+    "culpado": "beatriz",
+    "arma": "estatueta",
+    "motivo": "falsificacao",
+    "explicacao": "Foi Beatriz Arantes. Teodoro descobriu que a galeria vendia falsificações pintadas por Sofia sob pressão, e ia publicar tudo no jornal. Beatriz o levou ao escritório do mezanino, do qual só ela tem a chave, por volta das 21h15. Caio viu duas sombras discutindo. Ela o golpeou na nuca com a estatueta 'A Musa', de base redonda, empurrou o corpo escada abaixo para simular um acidente e lavou a estatueta. A queda não explica o ferimento redondo, e o champanhe estava limpo. Caio estava na varanda, Sofia na palestra, Augusto ao telefone, e Marta só chegou às 21h30."
+  }
+}

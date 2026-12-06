@@ -1,0 +1,10 @@
+# Dependências instaladas pelo npm (são recriadas com "npm install")
+node_modules/
+
+# Segredos: sua chave de API NUNCA deve ir para o git
+.env
+
+# Arquivos de sistema e logs
+npm-debug.log*
+.DS_Store
+Thumbs.db
